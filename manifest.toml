@@ -6,7 +6,7 @@ id = "mautrix_signal"
 name = "Matrix Signal bridge"
 description.en = "Matrix / Synapse puppeting bridge for Signal"
 description.fr = "Passerelle Matrix / Synapse pour Signal"
-version = "0.2611.0~ynh1"
+version = "0.2612.0~ynh1"
 
 maintainers = ["MayeulC", "nathanael-h"]
 
@@ -88,10 +88,10 @@ ram.runtime = "128M"
         in_subdir = false
         extract = false
         rename = "mautrix-signal"
-        amd64.url = "https://github.com/mautrix/signal/releases/download/v0.2611.0/mautrix-signal-amd64"
-        amd64.sha256 = "ebe29141f18ff1918b68d8993f9d4a56ae2e4c1aef9785d4010a0585e79f0559"
-        arm64.url = "https://github.com/mautrix/signal/releases/download/v0.2611.0/mautrix-signal-arm64"
-        arm64.sha256 = "8d7db9dcd4d9ddb0560fe2b1fe14a906394f9e956e62c8ab3c030c457fbfbaf0"
+        amd64.url = "https://github.com/mautrix/signal/releases/download/v0.2612.0/mautrix-signal-amd64"
+        amd64.sha256 = "7604bf783a4325f531305767914ae8cf711328f003a5cfe4ad0f27bf404afca8"
+        arm64.url = "https://github.com/mautrix/signal/releases/download/v0.2612.0/mautrix-signal-arm64"
+        arm64.sha256 = "e619619bc6b4c437bffb7e0fd4dac3f006ad9dbb5deba8f99535fa72ec4ff6af"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.amd64 = "^mautrix-signal-amd64$"
